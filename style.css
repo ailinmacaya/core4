@@ -1,0 +1,41 @@
+.tu_header {
+    position: relative;
+    height: 220px;
+
+}
+.user-photo {
+    width: 250px;       
+    height: 250px;
+    border-radius: 50%;
+   position: absolute;
+  top: 60  px;
+  left: 50px;
+  margin-top: 20px;
+
+}
+
+
+.top-nav {
+    height: 150px;
+    background-color: #00a2ff;
+    position: absolute;
+    top: 0; 
+    left: 0;
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+.tu_content {
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 500px;
+   
+
+}
+.user-photo {
+    width: 250px;
+    height: 250px;
+    border: solid 7px white;
+}
